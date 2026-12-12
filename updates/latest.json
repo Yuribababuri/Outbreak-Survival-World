@@ -1,8 +1,8 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "jar": "osw.jar",
   "exe": "OutbreakSurvivalWorld.exe",
   "assets": "assets.zip",
   "assetsId": "0.7.1",
-  "notes": "Smoother motorway cuttings under longer road bridges. 2,185 real weapons found where they'd really be (gun shops, police stations, military bases, farms, homes, car boots). Explosives, mortars and artillery. Heavy systems ride on trucks, pickups and vans and fire from the driver's seat; artillery is towed by lorries. Motorways now dip into cuttings under level road bridges."
+  "notes": "Smoother motorway cuttings with rounded banks under longer road bridges. 2,185 real weapons found where they'd really be (gun shops, police stations, military bases, farms, homes, car boots). Explosives, mortars and artillery. Heavy systems ride on trucks, pickups and vans and fire from the driver's seat; artillery is towed by lorries. Motorways now dip into cuttings under level road bridges."
 }
