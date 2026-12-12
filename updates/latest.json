@@ -1,0 +1,8 @@
+{
+  "version": "0.7.1",
+  "jar": "osw.jar",
+  "exe": "OutbreakSurvivalWorld.exe",
+  "assets": "assets.zip",
+  "assetsId": "0.7.1",
+  "notes": "Voxel survivors and zombies (adults and children), real car shapes for 101 models, 9 real guns with real magazines, fire rates and spread, detailed melee weapons, bridges where roads cross motorways."
+}
