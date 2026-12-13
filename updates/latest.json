@@ -1,8 +1,8 @@
 {
-  "version": "0.7.8",
+  "version": "0.7.9",
   "jar": "osw.jar",
   "exe": "OutbreakSurvivalWorld.exe",
   "assets": "assets.zip",
   "assetsId": "0.7.1",
-  "notes": "Fixed road surfaces vanishing into the ground next to bridges, so grass no longer shows on roads. Smoother motorway cuttings with rounded banks under longer road bridges. Roads sit level across their width with dirt verges, and the ground never pokes through them. 2,185 real weapons found where they'd really be (gun shops, police stations, military bases, farms, homes, car boots). Explosives, mortars and artillery. Heavy systems ride on trucks, pickups and vans and fire from the driver's seat; artillery is towed by lorries. Motorways now dip into cuttings under level road bridges."
+  "notes": "Dirt verges stop cleanly where roads meet. Fixed road surfaces vanishing into the ground next to bridges, so grass no longer shows on roads. Smoother motorway cuttings with rounded banks under longer road bridges. Roads sit level across their width with dirt verges, and the ground never pokes through them. 2,185 real weapons found where they'd really be (gun shops, police stations, military bases, farms, homes, car boots). Explosives, mortars and artillery. Heavy systems ride on trucks, pickups and vans and fire from the driver's seat; artillery is towed by lorries. Motorways now dip into cuttings under level road bridges."
 }
